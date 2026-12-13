@@ -9,7 +9,7 @@ redirect_from:
 
 Robotics and Localisation Researcher | Multi-Sensor Fusion | Visual-Inertial Odometry | SLAM
 
-I am a robotics researcher with an M.Sc. in Electronic Integrated Circuits (ranked 2nd in cohort) and a strong embedded-systems background. My work focuses on **visual-inertial odometry**, **SLAM**, and **multi-sensor fusion** (camera, IMU, wheel encoders, LiDAR, GPS).
+I am a robotics researcher with an M.Sc. in Electronic (ranked 2nd in cohort) and a strong embedded-systems background. My work focuses on **visual-inertial odometry**, **SLAM**, and **multi-sensor fusion** (camera, IMU, wheel encoders, LiDAR, GPS).
 
 I am the first author of one published journal paper and two manuscripts currently under review. I regularly benchmark real-time localisation pipelines (cuVSLAM, OKVIS2-X, ORB-SLAM3, RTAB-Map, VINS-Fusion, and others) on GPUs and NVIDIA Jetson platforms.
 
