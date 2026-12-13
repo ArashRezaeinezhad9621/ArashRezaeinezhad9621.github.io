@@ -22,7 +22,7 @@ repository               : "ArashRezaeinezhad9621/ArashRezaeinezhad9621.github.i
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Arash Rezaeinezhad"
   pronouns         : # example: "she/her"  
   bio              : "Robotics researcher specializing in Visual-Inertial Odometry, SLAM, and Multi-Sensor Fusion."
