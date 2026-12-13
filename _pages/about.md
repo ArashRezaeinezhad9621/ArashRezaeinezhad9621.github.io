@@ -7,9 +7,10 @@ redirect_from:
   - /about.html
 ---
 
-Robotics and Localisation Researcher | Multi-Sensor Fusion | Visual-Inertial Odometry | SLAM
+**Robotics and Localisation Researcher**  
+*Multi-Sensor Fusion · Visual-Inertial Odometry · SLAM*
 
-I am a robotics researcher with an M.Sc. in Electronic (ranked 2nd in cohort) and a strong embedded-systems background. My work focuses on **visual-inertial odometry**, **SLAM**, and **multi-sensor fusion** (camera, IMU, wheel encoders, LiDAR, GPS).
+I am a robotics researcher with an M.Sc. in Electronic Integrated Circuits (ranked 2nd in cohort) and a strong embedded-systems background. My work focuses on **visual-inertial odometry**, **SLAM**, and **multi-sensor fusion** (camera, IMU, wheel encoders, LiDAR, GPS).
 
 I am the first author of one published journal paper and two manuscripts currently under review. I regularly benchmark real-time localisation pipelines (cuVSLAM, OKVIS2-X, ORB-SLAM3, RTAB-Map, VINS-Fusion, and others) on GPUs and NVIDIA Jetson platforms.
 
@@ -24,6 +25,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 - Embedded & Edge Deployment (Jetson, Luckfox, etc.)
 
 ### Education
+
 **M.Sc. in Electronics**  
 Iran University of Science and Technology (IUST), Tehran, Iran  
 Sep 2019 – May 2022  
