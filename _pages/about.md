@@ -17,6 +17,7 @@ I am the first author of one published journal paper and two manuscripts current
 My research covers the full stack — from low-level sensor interfacing (SPI, I2C, USART) to ROS software in C++ and Python — with a strong focus on transferring systems from simulation to real robots.
 
 ### Research Interests
+
 - Visual-Inertial Odometry (VIO)
 - SLAM (Visual, LiDAR, Multi-Sensor)
 - Multi-Sensor Fusion & Sensor Calibration
@@ -28,16 +29,19 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 
 **M.Sc. in Electronics**  
 Iran University of Science and Technology (IUST), Tehran, Iran  
-Sep 2019 – May 2022  
-- GPA: 3.56/4.0 (17.81/20) — Ranked **2nd** in cohort  
+Sep 2019 – May 2022
+
+- GPA: 3.56/4.0 (17.81/20) — Ranked **2nd** in cohort
 - Thesis: *Vision and INS Sensor Fusion Based on AI*  
   Designed an end-to-end CNN/RNN visual-inertial odometry network for 6-DoF pose estimation. Built a custom Gazebo simulation, collected a new dataset, and evaluated the system with Absolute Trajectory Error (ATE).
 
 **B.Sc. in Electrical Engineering (Electronics)**  
 Ferdowsi University of Mashhad, Mashhad, Iran  
-Sep 2014 – Feb 2019  
+Sep 2014 – Feb 2019
+
 - GPA: 3.03/4.0 (15.15/20)
 
 ### Current Positions
+
 - **Robotics Engineer**, Autonomous Ground Robot Systems — Binafan, IUST (Apr 2026 – Present)
 - **Research Assistant**, Computer Vision for Robotics — Intelligent GPS Receiver Research Laboratory, IUST (Sep 2025 – Present)
