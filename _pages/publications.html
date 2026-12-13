@@ -6,7 +6,10 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <p>You can also find my articles on <a href="{{ site.author.googlescholar }}">my Google Scholar profile</a>.</p>
+  <p>
+    A complete list of my publications is also available on 
+    <strong><a href="{{ site.author.googlescholar }}">Google Scholar</a></strong>.
+  </p>
 {% endif %}
 
 {% include base_path %}
@@ -19,7 +22,7 @@ author_profile: true
         {% continue %}
       {% endif %}
       {% unless title_shown %}
-        <h2 id="{{ category[1].title | slugify }}">{{ category[1].title }}</h2>
+        <h2>{{ category[1].title }}</h2>
         <hr />
         {% assign title_shown = true %}
       {% endunless %}
