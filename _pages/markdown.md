@@ -8,7 +8,7 @@ author_profile: true
 **Arash Rezaeinezhad**  
 Robotics and Localisation Researcher  
 Tehran, Iran | arashrezaeinezhad9621@gmail.com  
-[Google Scholar](https://scholar.google.com/citations?user=web__SoAAAAJ) · [GitHub](https://github.com/ArashRezaeinezhad9621) · [LinkedIn](https://www.linkedin.com/in/arash-rezaeinezhad-3200b6194)
+[Google Scholar](https://scholar.google.com/citations?user=web__SoAAAAJ) · [GitHub](https://github.com/ArashRezaeinezhad9621) · [LinkedIn](https://www.linkedin.com/in/arash-rezaeinezhad-3200b6194) · [YouTube](https://www.youtube.com/@ArashRezaeinezhad)
 
 ---
 
