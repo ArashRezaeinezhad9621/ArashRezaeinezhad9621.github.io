@@ -42,7 +42,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     border: none;
   }
 
-  /* ===== 4-video grid (fixed alignment) ===== */
+  /* ===== Video grids (4 videos) ===== */
   .video-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -67,7 +67,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     font-size: 0.92rem;
     line-height: 1.45;
     color: #444;
-    flex-grow: 1; /* takes remaining space so videos align */
+    flex-grow: 1;
   }
 
   .video-item .video-wrapper {
@@ -77,7 +77,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     overflow: hidden;
     border-radius: 8px;
     box-shadow: 0 4px 14px rgba(0,0,0,0.10);
-    margin-top: auto; /* pushes video to the bottom */
+    margin-top: auto;
   }
 
   .video-item .video-wrapper iframe {
@@ -89,7 +89,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     border: none;
   }
 
-  /* Mobile: stack into one column */
+  /* Mobile */
   @media (max-width: 700px) {
     .video-grid {
       grid-template-columns: 1fr;
@@ -180,6 +180,46 @@ Handheld SLAM with Intel RealSense D435i in a two-storey building. Handles stair
     <p>Full ROS navigation stack with SLAM, path planning, and real-time obstacle avoidance (sim to real).</p>
     <div class="video-wrapper">
       <iframe src="https://www.youtube.com/embed/B02jFYfScdo" title="SLAM + Obstacle Avoidance" allowfullscreen></iframe>
+    </div>
+  </div>
+
+</div>
+
+---
+
+**More Recent Tests**
+
+<div class="video-grid">
+
+  <div class="video-item">
+    <h4>Implementing GeoFlow-SLAM | One Door + Different Speeds</h4>
+    <p>Testing GeoFlow-SLAM on a custom one-door dataset recorded at different speeds to evaluate tracking stability and robustness during fast motion.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/Yjke8rf04xU" title="GeoFlow-SLAM One Door Test" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="video-item">
+    <h4>Testing NVIDIA cuVSLAM v4.5 (ROS 2 Jazzy)</h4>
+    <p>cuVSLAM v4.5 on ROS 2 Jazzy using a custom one-room dataset with repeated square paths and turns at different speeds.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/hj_jnOUcWBg" title="cuVSLAM v4.5 Test" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="video-item">
+    <h4>Custom Indoor SLAM with ORB-SLAM3 on ROS 2 Jazzy</h4>
+    <p>ORB-SLAM3 running on ROS 2 Jazzy with Intel RealSense D435i on a custom two-room indoor dataset.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/AGztCg9usP4" title="ORB-SLAM3 on ROS 2 Jazzy" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="video-item">
+    <h4>OKVIS2-X on Custom D435i Dataset</h4>
+    <p>OKVIS2-X tested on a challenging two-storey building dataset with long corridors, fast motion, heavy blur, and loop closure.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/wOsjwAYM-j0" title="OKVIS2-X Test" allowfullscreen></iframe>
     </div>
   </div>
 
