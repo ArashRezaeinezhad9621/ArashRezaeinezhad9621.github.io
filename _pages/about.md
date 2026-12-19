@@ -19,11 +19,11 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 ### Selected Demonstrations
 
 <style>
-  /* Individual full-width style videos (the first 3) */
+  /* ===== Single videos (the first 3) ===== */
   .video-single {
     width: 85%;
     max-width: 860px;
-    margin: 0 auto 2.5em;
+    margin: 0 auto 2.8em;
   }
   .video-single .video-wrapper {
     position: relative;
@@ -42,28 +42,34 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     border: none;
   }
 
-  /* Grid for the 4 videos */
+  /* ===== 4-video grid (fixed alignment) ===== */
   .video-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 24px;
     margin: 2em 0 2.5em;
   }
+
   .video-item {
     display: flex;
     flex-direction: column;
+    height: 100%;
   }
+
   .video-item h4 {
     margin: 0 0 6px 0;
     font-size: 1.05rem;
     line-height: 1.35;
   }
+
   .video-item p {
-    margin: 0 0 12px 0;
+    margin: 0 0 14px 0;
     font-size: 0.92rem;
     line-height: 1.45;
     color: #444;
+    flex-grow: 1; /* takes remaining space so videos align */
   }
+
   .video-item .video-wrapper {
     position: relative;
     padding-bottom: 56.25%;
@@ -71,7 +77,9 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     overflow: hidden;
     border-radius: 8px;
     box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+    margin-top: auto; /* pushes video to the bottom */
   }
+
   .video-item .video-wrapper iframe {
     position: absolute;
     top: 0;
@@ -81,7 +89,11 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     border: none;
   }
 
+  /* Mobile: stack into one column */
   @media (max-width: 700px) {
+    .video-grid {
+      grid-template-columns: 1fr;
+    }
     .video-single {
       width: 100%;
     }
