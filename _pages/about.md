@@ -16,7 +16,7 @@ I am the first author of one published journal paper and two manuscripts current
 
 My research covers the full stack — from low-level sensor interfacing (SPI, I2C, USART) to ROS software in C++ and Python — with a strong focus on transferring systems from simulation to real robots.
 
-### Selected Demonstration
+### Selected Demonstrations
 
 **RTK Ground Truth Evaluation of Handheld SLAM on Jetson Orin**
 
@@ -25,6 +25,20 @@ Handheld SLAM evaluation on Jetson Orin Nano using high-accuracy RTK GPS as grou
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
   <iframe 
     src="https://www.youtube.com/embed/sQ2Ds7-5M2A" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
+**Enhanced RTAB-Map for Challenging Indoor Environments**
+
+Our improved RTAB-Map with Intel RealSense D435i handles low-texture surfaces, fast motion, and sudden lighting changes more robustly than the standard version in indoor environments.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
+  <iframe 
+    src="https://www.youtube.com/embed/OAKWw2TJYkc" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
     frameborder="0" 
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
