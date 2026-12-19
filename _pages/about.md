@@ -22,7 +22,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 
 Handheld SLAM evaluation on Jetson Orin Nano using high-accuracy RTK GPS as ground truth. Trajectories with and without loop closure are compared against RTK, and Absolute Trajectory Error (ATE) is calculated.
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 80%; margin: 1.5em 0;">
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
   <iframe 
     src="https://www.youtube.com/embed/sQ2Ds7-5M2A" 
     style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
