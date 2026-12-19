@@ -19,41 +19,123 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 ### Selected Demonstrations
 
 <style>
+  /* Individual full-width style videos (the first 3) */
+  .video-single {
+    width: 85%;
+    max-width: 860px;
+    margin: 0 auto 2.5em;
+  }
+  .video-single .video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+  }
+  .video-single .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+  }
+
+  /* Grid for the 4 videos */
   .video-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 20px;
-    margin: 1.5em 0;
+    gap: 24px;
+    margin: 2em 0 2.5em;
   }
   .video-item {
     display: flex;
     flex-direction: column;
   }
   .video-item h4 {
-    margin: 0 0 8px 0;
-    font-size: 1rem;
-    line-height: 1.3;
+    margin: 0 0 6px 0;
+    font-size: 1.05rem;
+    line-height: 1.35;
   }
   .video-item p {
-    margin: 0 0 10px 0;
-    font-size: 0.9rem;
-    line-height: 1.4;
+    margin: 0 0 12px 0;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: #444;
   }
-  .video-wrapper {
+  .video-item .video-wrapper {
     position: relative;
     padding-bottom: 56.25%;
     height: 0;
     overflow: hidden;
-    border-radius: 6px;
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
   }
-  .video-wrapper iframe {
+  .video-item .video-wrapper iframe {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
+    border: none;
+  }
+
+  @media (max-width: 700px) {
+    .video-single {
+      width: 100%;
+    }
   }
 </style>
+
+**RTK Ground Truth Evaluation of Handheld SLAM on Jetson Orin**
+
+Handheld SLAM evaluation on Jetson Orin Nano using high-accuracy RTK GPS as ground truth. Trajectories with and without loop closure are compared against RTK, and Absolute Trajectory Error (ATE) is calculated.
+
+<div class="video-single">
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/sQ2Ds7-5M2A" 
+      title="RTK Ground Truth Evaluation"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+**Enhanced RTAB-Map for Challenging Indoor Environments**
+
+Our improved RTAB-Map with Intel RealSense D435i handles low-texture surfaces, fast motion, and sudden lighting changes more robustly than the standard version in indoor environments.
+
+<div class="video-single">
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/OAKWw2TJYkc" 
+      title="Enhanced RTAB-Map"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+**Handheld D435i SLAM: Two-Storey Building with Robust Loop Closure**
+
+Handheld SLAM with Intel RealSense D435i in a two-storey building. Handles stairs, dynamic people, fast motion, rapid rotations, lighting changes, low-texture surfaces, and long corridors, with strong loop closure.
+
+<div class="video-single">
+  <div class="video-wrapper">
+    <iframe 
+      src="https://www.youtube.com/embed/SHjywFZ9H-c" 
+      title="Handheld D435i SLAM"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+---
+
+**Additional Demonstrations**
 
 <div class="video-grid">
 
@@ -61,7 +143,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     <h4>Autonomous Disinfection Robot | Multi-Goal Mission</h4>
     <p>Robot explores the office, visits multiple goals, and returns to start using SLAM + ROS navigation stack.</p>
     <div class="video-wrapper">
-      <iframe src="https://www.youtube.com/embed/MgPIhyvqNBc" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/MgPIhyvqNBc" title="Multi-Goal Mission" allowfullscreen></iframe>
     </div>
   </div>
 
@@ -69,7 +151,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     <h4>CNN + RNN for 6-DoF Pose Estimation</h4>
     <p>End-to-end deep learning VIO (CNN + RNN) trained on a custom Gazebo tennis court dataset.</p>
     <div class="video-wrapper">
-      <iframe src="https://www.youtube.com/embed/dLFB3O0rpIU" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/dLFB3O0rpIU" title="CNN + RNN VIO" allowfullscreen></iframe>
     </div>
   </div>
 
@@ -77,7 +159,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     <h4>VL53L1X Sensors in Gazebo</h4>
     <p>Proximal ToF sensors detect table edges that low-mounted LiDAR misses, enabling proper obstacle avoidance.</p>
     <div class="video-wrapper">
-      <iframe src="https://www.youtube.com/embed/XFcRXFlvYjM" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/XFcRXFlvYjM" title="VL53L1X Sensors" allowfullscreen></iframe>
     </div>
   </div>
 
@@ -85,7 +167,7 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
     <h4>Autonomous Disinfection Robot | SLAM + Obstacle Avoidance</h4>
     <p>Full ROS navigation stack with SLAM, path planning, and real-time obstacle avoidance (sim to real).</p>
     <div class="video-wrapper">
-      <iframe src="https://www.youtube.com/embed/B02jFYfScdo" frameborder="0" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/B02jFYfScdo" title="SLAM + Obstacle Avoidance" allowfullscreen></iframe>
     </div>
   </div>
 
