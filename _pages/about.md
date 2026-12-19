@@ -18,46 +18,77 @@ My research covers the full stack — from low-level sensor interfacing (SPI, I2
 
 ### Selected Demonstrations
 
-**RTK Ground Truth Evaluation of Handheld SLAM on Jetson Orin**
+<style>
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin: 1.5em 0;
+  }
+  .video-item {
+    display: flex;
+    flex-direction: column;
+  }
+  .video-item h4 {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+    line-height: 1.3;
+  }
+  .video-item p {
+    margin: 0 0 10px 0;
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 6px;
+  }
+  .video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>
 
-Handheld SLAM evaluation on Jetson Orin Nano using high-accuracy RTK GPS as ground truth. Trajectories with and without loop closure are compared against RTK, and Absolute Trajectory Error (ATE) is calculated.
+<div class="video-grid">
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
-  <iframe 
-    src="https://www.youtube.com/embed/sQ2Ds7-5M2A" 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
-    frameborder="0" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen>
-  </iframe>
-</div>
+  <div class="video-item">
+    <h4>Autonomous Disinfection Robot | Multi-Goal Mission</h4>
+    <p>Robot explores the office, visits multiple goals, and returns to start using SLAM + ROS navigation stack.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/MgPIhyvqNBc" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
 
-**Enhanced RTAB-Map for Challenging Indoor Environments**
+  <div class="video-item">
+    <h4>CNN + RNN for 6-DoF Pose Estimation</h4>
+    <p>End-to-end deep learning VIO (CNN + RNN) trained on a custom Gazebo tennis court dataset.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/dLFB3O0rpIU" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
 
-Our improved RTAB-Map with Intel RealSense D435i handles low-texture surfaces, fast motion, and sudden lighting changes more robustly than the standard version in indoor environments.
+  <div class="video-item">
+    <h4>VL53L1X Sensors in Gazebo</h4>
+    <p>Proximal ToF sensors detect table edges that low-mounted LiDAR misses, enabling proper obstacle avoidance.</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/XFcRXFlvYjM" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
-  <iframe 
-    src="https://www.youtube.com/embed/OAKWw2TJYkc" 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
-    frameborder="0" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen>
-  </iframe>
-</div>
+  <div class="video-item">
+    <h4>Autonomous Disinfection Robot | SLAM + Obstacle Avoidance</h4>
+    <p>Full ROS navigation stack with SLAM, path planning, and real-time obstacle avoidance (sim to real).</p>
+    <div class="video-wrapper">
+      <iframe src="https://www.youtube.com/embed/B02jFYfScdo" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
 
-**Handheld D435i SLAM: Two-Storey Building with Robust Loop Closure**
-
-Handheld SLAM with Intel RealSense D435i in a two-storey building. Handles stairs, dynamic people, fast motion, rapid rotations, lighting changes, low-texture surfaces, and long corridors, with strong loop closure.
-
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
-  <iframe 
-    src="https://www.youtube.com/embed/SHjywFZ9H-c" 
-    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
-    frameborder="0" 
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-    allowfullscreen>
-  </iframe>
 </div>
 
 ### Research Interests
