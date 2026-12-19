@@ -46,6 +46,20 @@ Our improved RTAB-Map with Intel RealSense D435i handles low-texture surfaces, f
   </iframe>
 </div>
 
+**Handheld D435i SLAM: Two-Storey Building with Robust Loop Closure**
+
+Handheld SLAM with Intel RealSense D435i in a two-storey building. Handles stairs, dynamic people, fast motion, rapid rotations, lighting changes, low-texture surfaces, and long corridors, with strong loop closure.
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.5em 0;">
+  <iframe 
+    src="https://www.youtube.com/embed/SHjywFZ9H-c" 
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+</div>
+
 ### Research Interests
 
 - Visual-Inertial Odometry (VIO)
